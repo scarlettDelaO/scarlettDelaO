@@ -1,72 +1,146 @@
-# 👋 ¡Hola! Soy Scarlett García de la O.
+# ¡Hola! Soy Scarlett de la O. 👩🏻‍💻
 
-[![GitHub followers](https://img.shields.io/github/followers/scarlettDelaO?label=Seguidores&style=social)](https://github.com/scarlettDelaO)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sígueme-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/scarlett-de-la-o-872965300)
-[![Email](https://img.shields.io/badge/Email-scarlettodal13@gmail.com-red?logo=gmail&logoColor=white)](mailto:scarlettodal13@gmail.com)
+### Ingeniera en Software | Full Stack Developer | Backend Developer
 
-🎓 *Estudiante de Ingeniería en Software | Técnica en Programación*  
-💻 *Apasionada por el desarrollo web, automatización de procesos y bases de datos*  
-🚀 *Buscando oportunidades para seguir aprendiendo y aportar soluciones reales*
+💜 *Del análisis de requerimientos a la implementación: construyendo soluciones que aportan valor.*
 
 ---
 
-## 💡 Sobre mí
+## ✨ Sobre mí
 
-Soy recién egresada de Ingeniería en Software por la Universidad Politécnica de Pachuca, con formación técnica como Técnico en Programación por el CBTIS No. 8.
+Soy **Ingeniera en Software**, con experiencia en desarrollo de aplicaciones web, lógica de negocio, diseño de bases de datos e integración de sistemas.
 
-He trabajado en proyectos reales utilizando tecnologías como:
+Me gusta comprender cómo funciona cada proceso antes de llevarlo al código. He participado en el desarrollo y evolución de sistemas institucionales, desde el análisis de requerimientos hasta la implementación de funcionalidades y solución de incidencias.
 
-🛠️ **Tecnologías:**  
-- Laravel, HTML/CSS, Angular, Flask  
-- Android Studio, Kotlin, VB.NET, C#  
-- MySQL, phpMyAdmin, SQL Server, MongoDB  
-- Git, Unity, Visual Studio, Insomnia, Blender  
+Mi experiencia se concentra principalmente en **backend con PHP y Laravel**, aunque también he trabajado con tecnologías frontend, Java, Spring Boot y diferentes motores de bases de datos.
 
-🔄 **Metodologías ágiles:** Scrum, Kanban  
-🧰 **Herramientas de trabajo:** GitHub, Trello, Miro, Asana
+Me interesa construir software funcional, organizado y mantenible, así como seguir aprendiendo y enfrentar nuevos retos tecnológicos.
 
 ---
 
-## 🌟 Proyectos destacados
+## 💻 Tecnologías y herramientas
 
-| Proyecto | Tecnologías | Descripción |
-|---------|-------------|-------------|
-| **JolyMakeUp** | Laravel + phpMyAdmin | Tienda web con carrito, login, panel admin |
-| **UPP App** | Android + Laravel API | App con autenticación biométrica y conexión API |
-| **QuizzVita** | C# + SQL Server | Test de salud mental con almacenamiento de resultados |
-| **RA Solar** | Unity + Vuforia | Sistema solar en realidad aumentada |
-| **Registro vehicular** | VB.NET + Google Maps API | CRUD con mapas y encriptación, desplegado en IIS |
-| **Ferretería “El Software”** | C++ + Scrum + Kanban | Proyecto ágil con documentación y diseño |
-| **Cliente SOAP Android** | KSOAP + NetBeans | Cliente móvil para consumir Web Services SOAP |
-| **Angular + Flask App** | Angular Material + Flask | Frontend moderno con backend RESTful ligero |
+**Backend**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Frontend**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+
+**Bases de datos**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+**Herramientas y entorno**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+**Arquitectura y desarrollo:** REST API · DDD · MVC · OAuth · JSON
+
+**Metodologías:** Scrum · Kanban
 
 ---
 
-## 📜 Certificaciones
+## 🚀 Experiencia profesional
 
-- ✅ Google Cloud Engineering Certificate – Google (2025)  
-- ✅ Comunicación efectiva – Santander (2025)  
-- ✅ IA y productividad – Santander (2025)  
-- ✅ Gestión de proyectos y Agile – Santander (2025)  
-- ✅ Google Cloud Foundations Certificate – Google (2024)  
-- ✅ Escuela de Otoño en Sistemas Distribuidos – INAOE (2023)  
-- ✅ Yo prevengo la violencia – Capacítate para el Empleo (2023)
+### Tesorería Municipal de Pachuca
+
+**Desarrolladora Full Stack | Auxiliar Administrativo**
+
+Participé en el desarrollo y evolución de sistemas institucionales, principalmente en:
+
+**SICOC — Sistema Integral de Control de Cajas**
+
+- Desarrollo de más de 8 módulos funcionales para procesos de recaudación municipal, cajas, depósitos bancarios, facturación y reportes.
+- Diseño e implementación de más de 30 estructuras de base de datos mediante migraciones, modelos y relaciones.
+- Automatización del procesamiento de archivos TXT bancarios para el registro y conciliación de depósitos.
+- Implementación de lógica de negocio y atención de incidencias durante el desarrollo y puesta en operación del sistema.
+
+**Portal de Facturación**
+
+- Actualización e integración del portal público con los servicios de SICOC.
+- Consumo de endpoints, intercambio de información JSON y autenticación OAuth mediante Laravel Passport.
+
+**Portal de Cuenta Pública**
+
+- Participación en la organización y estructura de contenidos para la consulta de información pública municipal.
+- Gestión de cambios y versiones del código mediante GitLab.
 
 ---
 
-## 🧠 Habilidades Técnicas
+## 🧩 Proyectos destacados
 
-- **Lenguajes:** Python, Java, C++, C#, VB.NET, Kotlin  
-- **Web:** HTML, CSS, Laravel, Angular, Flask  
-- **Bases de datos:** MySQL, phpMyAdmin, SQL Server, MongoDB  
-- **Herramientas:** Git, Android Studio, Unity, Visual Studio, Insomnia  
-- **Metodologías:** Scrum, Kanban
+### Cliente web Angular con Flask
+
+**Angular · Angular Material · Flask · REST API**
+
+Desarrollo de una aplicación web con componentes reutilizables, rutas protegidas, navegación dinámica e integración con servicios REST.
+
+### UPP App — Aplicación móvil con autenticación biométrica
+
+**Kotlin · Android Studio · Laravel · MySQL · REST API**
+
+Implementación de autenticación mediante huella digital e integración de servicios REST para la comunicación entre cliente y servidor.
+
+### Sistema de registro vehicular con geolocalización
+
+**VB.NET · C# · SQL Server · Google Maps API · IIS**
+
+Integración de Google Maps API para visualizar la ubicación geográfica de vehículos y servicios web para el cifrado de información.
 
 ---
 
-## 🌍 Contacto
+## 🎓 Formación académica
 
-📧 **Email:** scarlettodal13@gmail.com  
-🔗 **LinkedIn:** [linkedin.com/in/scarlett-de-la-o-872965300](https://linkedin.com/in/scarlett-de-la-o-872965300)  
-🐙 **GitHub:** [github.com/scarlettDelaO](https://github.com/scarlettDelaO)
+**Ingeniería en Software**  
+Universidad Politécnica de Pachuca | 2022–2026
 
+**Técnico en Programación**  
+CBTIS No. 8 | 2019–2022
+
+---
+
+## 📜 Certificaciones y formación complementaria
+
+- Google Cloud Engineering Certificate — Google (2025).
+- Google Cloud Foundations Certificate — Google (2024).
+- Comunicación efectiva, IA y productividad — Santander Open Academy (2025).
+- Gestión de proyectos y Agile — Santander Open Academy (2025).
+- Escuela de Otoño en Sistemas Distribuidos — INAOE (2023).
+
+---
+
+## 🌱 Actualmente
+
+- Fortaleciendo mis conocimientos en Java y Spring Boot.
+- Explorando nuevas herramientas y arquitecturas para el desarrollo backend.
+- Interesada en desarrollar soluciones escalables y mejorar continuamente mis prácticas de programación.
+
+---
+
+## 📫 Contacto
+
+[![Email](https://img.shields.io/badge/Email-6C4AB6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:scarlettodal13@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4169A1?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/scarlett-de-la-o-872965300)
+[![GitHub](https://img.shields.io/badge/GitHub-242038?style=for-the-badge&logo=github&logoColor=white)](https://github.com/scarlettDelaO)
+
+📍 Pachuca, Hidalgo, México  
+🗣️ Español: Nativo · Inglés técnico: Básico
+
+---
+
+*Construyendo, aprendiendo y mejorando una línea de código a la vez.* 💜
